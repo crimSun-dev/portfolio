@@ -1087,8 +1087,8 @@ button.frame-plate{cursor:zoom-in;-webkit-appearance:none;appearance:none}
 
 /* --- who I've built for: a photo, what was built, then who it was for ---
    Same plate, brackets and orbit ring as the video tiles; photos are 4:3 so
-   faces survive the crop. The Sampoerna card has no public link, so it is a
-   plain block and takes no hover. */
+   faces survive the crop. The Erry Sunarli card has no link, so it takes
+   no hover. */
 .tiles.clients{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;align-items:start}
 .client-photo{aspect-ratio:4/3}
 .client-photo img{
@@ -1097,12 +1097,7 @@ button.frame-plate{cursor:zoom-in;-webkit-appearance:none;appearance:none}
   transition:filter .5s var(--ease),transform 1.1s var(--ease);
 }
 .tile a:hover .client-photo img,.tile a:focus-visible .client-photo img{filter:none;transform:scale(1.03)}
-.client-card{display:block}
 .client .tile-foot i{font-size:13px;line-height:1.55;max-width:60ch}
-.client-cap{
-  margin:10px 2px 0;font-family:var(--f-hud);font-size:11px;
-  letter-spacing:.08em;color:var(--ink-3);
-}
 .client-people{margin:16px 0 0;padding:14px 0 0 2px;border-top:1px solid var(--hairline);display:grid;gap:12px}
 .client-people dt{
   font-family:var(--f-hud);font-size:12px;font-weight:600;letter-spacing:.1em;
@@ -1645,7 +1640,7 @@ button.frame-plate{cursor:zoom-in;-webkit-appearance:none;appearance:none}
   .client-photo{max-width:3.2in}
   .client .brackets,.client .tile-media::before{display:none!important}
   .client-people dt,.client .tile-foot b{color:#111!important}
-  .client-people dd,.client .tile-foot i,.client-cap{color:#222!important}
+  .client-people dd,.client .tile-foot i{color:#222!important}
 }
 
 /* ============================== REDUCED MOTION ============================== */
