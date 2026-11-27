@@ -76,7 +76,9 @@ Draven Chen is a Computer Science undergraduate who has already shipped commerci
 - **Email:** two addresses, both confirmed for public display as live mailto links. draven.chen1st@gmail.com is the direct/personal contact and stays primary; crimsun.studio1st@gmail.com is the crimSun studio address.
 - **Links:** github.com/crimSun-dev · github.com/crimSun-dev/academic-assignments-project-portfolio · credly.com/users/draven-chen · instagram.com/crimsun.studio · crimsun-studios.itch.io · linkedin.com/in/draven-chen-151764357 · youtube.com/@itsFuSon · youtube.com/@fuseon8463
 
-**Explicitly absent — must never be invented:** professional employment history, internships, testimonials, references, client work, download or star counts, revenue figures, team members, awards, press coverage, and any studio staff beyond Draven himself.
+- **Client work (real, confirmed by Draven, 27 Nov 2026):** Senior Lead Developer for CK Song and Erry Sunarli (CK Coaching Group, ajarin.org) and for Reynold Hutabarat (Sampoerna University admissions: Qiscus Lead Action Tracker and qexport). Shown in "Who I've built for" with photos the three agreed to publish; each credential is sourced in an HTML comment beside it. Write "honorary doctorate" for CK Song, never "PhD" or "Dr.". Phrase it as "I built software for…", never as endorsement or partnership.
+
+**Explicitly absent — must never be invented:** internships, testimonials, references, client work beyond the entries above, download or star counts, revenue figures, team members, awards, press coverage, and any studio staff beyond Draven himself.
 
 ## Product Principles
 
