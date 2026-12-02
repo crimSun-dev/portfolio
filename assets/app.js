@@ -275,8 +275,8 @@
 
     var COPY = {
       all: {
-        role: 'Software engineer <i>·</i> game systems programmer',
-        fact: "I've shipped a Godot editor plugin as a paid asset and two WebGL games you can play in this tab, no install. Computer Science at SNHU, graduating mid-2027.",
+        role: 'Computer &amp; software engineer <i>·</i> full-stack web developer <i>·</i> game developer <i>·</i> AI &amp; STEM researcher',
+        fact: "Computer Science major with a triple minor in Applied Mathematics, Psychology, and Creative Writing.",
         status: 'Open to software engineering &amp; game development roles · Bogor, Indonesia · remote-ready',
         lead: 1, primary: 0
       },
@@ -293,8 +293,8 @@
         lead: 1, primary: 0
       },
       creator: {
-        role: 'Creator <i>·</i> competitive player <i>·</i> engineer',
-        fact: "Two YouTube channels, a decade of Minecraft, four perfect Dragon Ball games, and a video that doubled a server's population. I build the games too.",
+        role: 'Gamer <i>·</i> vlogger <i>·</i> game &amp; plugin maker',
+        fact: "Two YouTube channels, a decade of Minecraft, four perfect games on Steam, and food and travel vlogs from Japan. When I'm not playing or filming, I'm building: a Godot editor plugin sold on itch.io, and games you can play in your browser.",
         status: 'Open to creator partnerships &amp; game development roles · Bogor, Indonesia · remote-ready',
         lead: 1, primary: 0
       }
