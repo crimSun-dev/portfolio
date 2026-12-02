@@ -16,7 +16,7 @@
   --ink:       #F3EFE9;
   --ink-2:     #ADA79F;
   --ink-3:     #9A948B;   /* 6.7:1 on void, 4.9:1 under the brightest field */
-  --ink-4:     #7A746C;   /* decorative HUD labels only, never body text */
+  --ink-4:     #878178;   /* 5.2:1 on void; small HUD labels only, never body text */
 
   /* the flame ramp */
   --crim:      #FF2E1F;
@@ -78,7 +78,7 @@ p,li,figcaption{text-wrap:pretty}
 
 .skip{
   position:absolute;left:-9999px;top:0;z-index:99;
-  background:var(--crim);color:#fff;padding:.7rem 1.1rem;font-size:14px;
+  background:var(--crim);color:#12060A;padding:.7rem 1.1rem;font-size:14px;font-weight:700;
 }
 .skip:focus{left:10px;top:10px}
 :focus-visible{outline:2px solid var(--solar);outline-offset:3px}
@@ -1564,8 +1564,8 @@ button.frame-plate{cursor:zoom-in;-webkit-appearance:none;appearance:none}
     -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
     border-top:1px solid var(--hairline);
   }
-  .mast-nav a{flex:1;flex-direction:column;gap:2px;justify-content:center;min-height:56px;font-size:9.5px;padding:0 2px}
-  .mast-nav a em{font-size:8.5px}
+  .mast-nav a{flex:1;flex-direction:column;gap:2px;justify-content:center;min-height:56px;font-size:11.5px;letter-spacing:.04em;padding:0 2px}
+  .mast-nav a em{font-size:10px}
   /* six tabs will not fit a thumb bar — Origin stays reachable by scrolling */
   .mast-nav a[href="#about"]{display:none}
   .chan-head{grid-template-columns:auto minmax(0,1fr);gap:12px}
@@ -1581,7 +1581,7 @@ button.frame-plate{cursor:zoom-in;-webkit-appearance:none;appearance:none}
   .arc li::before{left:12px}
   .arc li::after{left:8px}
   .quote{padding:16px 16px}
-  .mast-nav a::after{left:26%;width:48%;bottom:9px}
+  .mast-nav a::after{left:26%;width:48%;bottom:3px}
   .mast-nav a::before{inset:6px 3px}
   .foot{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
   .masthead{padding:12px var(--gut)}
